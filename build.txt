@@ -1,0 +1,7 @@
+displayName = Fargo's Mutant Mod KR
+author = mine_jango
+version = 3.3.6.700
+modReferences = Fargowiltas
+translationMod = true
+side = Client
+sortAfter = Fargowiltas
